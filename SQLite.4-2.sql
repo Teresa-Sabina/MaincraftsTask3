@@ -1,0 +1,1 @@
+SELECT c.region, sum(o.profit) as Total_Profit from CustOrderExcelTask3 o JOIN CustExcelTask3 c ON o.cust_id = c.cust_id GROUP By c.region HAVING Total_Profit < 1000;

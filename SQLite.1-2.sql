@@ -1,0 +1,1 @@
+SELECT strftime('%Y', orderdate) as year1, strftime('%m', orderdate) as month1, sum(sales) as Monthly_Sales, sum(profit) as Monthly_profit from CustOrderExcelTask3 GROUP BY year1,month1 ORDER BY year1,month1;

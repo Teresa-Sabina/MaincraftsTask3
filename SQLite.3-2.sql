@@ -1,0 +1,1 @@
+SELECT order_id, sales, CASE WHEN sales > 1000 THEN 'High Value' WHEN sales BETWEEN 500 and 1000 THEN 'Medium Value' ELSE 'Low Value' END AS Order_type FROM CustOrderExcelTask3
